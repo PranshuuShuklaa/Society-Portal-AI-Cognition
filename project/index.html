@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Infinity | The Tech Society, SGGSCC</title>
+<meta name="description" content="Infinity is the tech society of Sri Guru Gobind Singh College of Commerce, University of Delhi.">
+<link rel="icon" href="assets/logo.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Schibsted+Grotesk:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <linearGradient id="gInf" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1F8499"/><stop offset="1" stop-color="#C2123E"/></linearGradient>
+</defs></svg>
+
+<canvas id="bg" aria-hidden="true"></canvas>
+<div id="fx" aria-hidden="true"></div>
+<div id="cur" aria-hidden="true"><div class="dot"></div><div class="ring"><i><svg viewBox="0 0 120 60"><path d="M60 30C60 30 45 6 26 6 10 6 4 18 4 30s6 24 22 24c19 0 34-24 34-24s15-24 34-24c16 0 22 12 22 24s-6 24-22 24c-19 0-34-24-34-24z" fill="none" stroke="#1F8499" stroke-width="9" stroke-linecap="round"/></svg></i></div></div>
+<div id="curtain" aria-hidden="true"><div class="lockup"><svg class="inf" viewBox="0 0 120 60"><path id="curPath" pathLength="1" d="M60 30C60 30 45 6 26 6 10 6 4 18 4 30s6 24 22 24c19 0 34-24 34-24s15-24 34-24c16 0 22 12 22 24s-6 24-22 24c-19 0-34-24-34-24z"/></svg><span class="word">INFINITY</span></div></div>
+<div id="bar"></div>
+<div id="toast" role="status"></div>
+<div id="idleHint" class="mono">Idle &middot; move to wake</div>
+
+<div id="intro" aria-hidden="true">
+  <div class="pn t"></div><div class="pn b"></div>
+  <div id="introLogoW"><img id="introLogo" alt=""></div>
+  <div id="introCenter"><div id="introMove"><div id="introMark" class="lockup"><svg class="inf" viewBox="0 0 120 60"><path id="introPath" pathLength="1" d="M60 30C60 30 45 6 26 6 10 6 4 18 4 30s6 24 22 24c19 0 34-24 34-24s15-24 34-24c16 0 22 12 22 24s-6 24-22 24c-19 0-34-24-34-24z"/></svg><span class="word"><span class="l">I</span><span class="l">N</span><span class="l">F</span><span class="l">I</span><span class="l">N</span><span class="l">I</span><span class="l">T</span><span class="l">Y</span></span></div></div></div>
+  <p id="introSub" class="mono">The Tech Society &middot; SGGSCC</p>
+  <div id="introCount">000</div>
+</div>
+
+<header id="nav">
+  <div class="nav-in wrap">
+    <a class="logo lockup" id="navLogo" href="#home" data-nav aria-label="Infinity home"><svg class="inf" viewBox="0 0 120 60"><path d="M60 30C60 30 45 6 26 6 10 6 4 18 4 30s6 24 22 24c19 0 34-24 34-24s15-24 34-24c16 0 22 12 22 24s-6 24-22 24c-19 0-34-24-34-24z"/></svg><span class="word">INFINITY</span></a>
+    <nav class="links mono" aria-label="Main">
+      <a href="#home" data-nav data-v="home">Home</a>
+      <a href="#events" data-nav data-v="events">Events</a>
+      <a href="#team" data-nav data-v="team">Team</a>
+      <a href="#contact" data-nav data-v="contact">Contact</a>
+    </nav>
+    <a class="btn btn-fill btn-sm join" href="#contact" data-nav>Join us <span class="ar">&rarr;</span></a>
+    <button class="burger" id="burger" type="button" aria-label="Menu"><span></span></button>
+  </div>
+</header>
+
+<main>
+<!-- HOME -->
+<section class="view" id="home">
+  <div class="hero wrap">
+    <div class="hero-top mono" data-in><span>The Tech Society</span><span>Sri Guru Gobind Singh College of Commerce</span><span>Delhi</span></div>
+    <h1 class="hw" aria-label="Infinity" id="hw"></h1>
+    <div class="hero-grid">
+      <div class="meta mono" data-in><span><b>Est.</b>Demo year</span><span><b>Dept.</b>Technology</span><span><b>Session</b>2025&ndash;26</span></div>
+      <div data-in>
+        <p class="lead">Gaming nights, cyber weeks and build sprints, run by students who would rather <em>make</em> it than watch it.</p>
+        <div class="cta">
+          <a class="btn btn-fill" href="#events" data-nav>Explore events <span class="ar">&rarr;</span></a>
+          <a class="btn" href="#team" data-nav>Meet the team</a>
+        </div>
+      </div>
+      <div class="ringb" data-in data-par="-0.06">
+        <div class="sc" id="ringSc"><div class="spin" id="ringSpin"><svg viewBox="0 0 200 200" aria-hidden="true"><defs><path id="circ" d="M100,100 m-86,0 a86,86 0 1,1 172,0 a86,86 0 1,1 -172,0"/></defs><text><textPath href="#circ" textLength="535" lengthAdjust="spacing">The Tech Society &middot; SGGSCC &middot; Delhi &middot; Infinity &middot; </textPath></text></svg></div></div>
+        <img src="assets/logo.png" alt="Infinity The Tech Society logo">
+      </div>
+    </div>
+    <div class="scroll-cue mono" data-in><i></i><span>Scroll</span></div>
+  </div>
+
+  <div id="pin"><div class="pin-s">
+    <div class="wrap pin-h"><div class="big">What we do<br>all year</div><div class="mono pin-cnt" id="pinCnt">01 / 05</div></div>
+    <div class="wrap"><div class="pin-line"><i id="pinLine"></i></div></div>
+    <div class="track" id="track"></div>
+  </div></div>
+
+  <div class="dark sec">
+    <div class="wrap">
+      <div class="about">
+        <div class="kick mono" data-r>About</div>
+        <div class="txt">
+          <p data-r>A student-led tech society for people who want hands-on practice, not just slides.</p>
+          <p data-r>Infinity runs seminars, workshops, competitions and group projects at SGGSCC, University of Delhi. Sample copy for the demo build; swap in the society's own words before launch.</p>
+        </div>
+        <figure class="campus" data-r>
+          <img src="assets/campus.jpg" alt="Sri Guru Gobind Singh College of Commerce, Pitampura" loading="lazy">
+          <figcaption class="mono"><span>Campus, Pitampura</span><span>SGGSCC</span></figcaption>
+        </figure>
+      </div>
+      <div class="stats">
+        <div class="stat" data-r><div class="n"><span data-count="600">600</span><sup>+</sup></div><p class="mono">Followers (demo)</p></div>
+        <div class="stat" data-r><div class="n"><span data-count="40">40</span></div><p class="mono">Members (demo)</p></div>
+        <div class="stat" data-r><div class="n"><span data-count="12">12</span></div><p class="mono">Events a year (demo)</p></div>
+        <div class="stat" data-r><div class="n"><span data-count="5">5</span></div><p class="mono">Departments (demo)</p></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec" style="padding-top:0">
+    <div class="wrap">
+      <div class="ig-h" data-r>
+        <div class="ig-id"><img src="assets/logo.png" alt=""><div><b>infinity.sggscc</b><span class="mono">Instagram &middot; demo posts</span></div></div>
+        <a class="btn" href="https://www.instagram.com/infinity.sggscc" target="_blank" rel="noopener">Follow <span class="ar">&nearr;</span></a>
+      </div>
+      <div class="ig-grid" id="igGrid"></div>
+    </div>
+  </div>
+
+</section>
+
+<!-- EVENTS -->
+<section class="view" id="events">
+  <div class="wrap">
+    <div class="page-h">
+      <h1 class="split">Events</h1>
+      <div class="row2"><div class="kick mono" data-r>Demo listing</div><p class="d" data-r>Placeholder events to show the layout. Filter by category, then follow the season line down the page.</p><p class="d mono" data-r>Titles, dates and places are samples.</p></div>
+    </div>
+    <div class="tabs" id="chips" role="group" aria-label="Filter events"></div>
+    <div class="grid" id="evGrid"></div>
+    <div class="sec" style="padding-bottom:30px">
+      <div class="sh"><div class="kick mono" data-r>Season</div><h2 class="split">The year in order</h2><span></span></div>
+      <div class="tl" id="tl1"><i class="fill"></i></div>
+    </div>
+    <div style="height:90px"></div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="view" id="team">
+  <div class="wrap">
+    <div class="page-h">
+      <h1 class="split">The team</h1>
+      <div class="row2"><div class="kick mono" data-r>Session 2025&ndash;26</div><p class="d" data-r>Eight demo badges. Names, photos and roles get dropped in later.</p><p class="d mono" data-r>All people shown are placeholders.</p></div>
+    </div>
+  </div>
+  <div class="crew-band">
+    <div class="wrap">
+      <div class="crew-top mono"><span>Core + executive</span><span>Hanging by a lanyard</span></div>
+      <div class="crew" id="crew"></div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="sec">
+      <div class="sh"><div class="kick mono" data-r>Departments</div><h2 class="split">Who does what</h2><span></span></div>
+      <div class="depts" id="depts"></div>
+    </div>
+    <div class="sec" style="padding-top:0">
+      <div class="sh"><div class="kick mono" data-r>Rhythm</div><h2 class="split">A year at Infinity</h2><span></span></div>
+      <div class="tl" id="tl2"><i class="fill"></i></div>
+    </div>
+    <div class="sec" style="padding-top:20px">
+      <div class="quote"><div class="kick mono" data-r>Motto (demo)</div><blockquote class="split">Build it, break it, <em>explain it</em> to someone else.</blockquote></div>
+    </div>
+  </div>
+  <div class="band"><div class="wrap"><h2 class="split">Join the next batch</h2><a class="btn" href="#contact" data-nav>Apply <span class="ar">&rarr;</span></a></div></div>
+</section>
+
+<!-- CONTACT -->
+<section class="view" id="contact">
+  <div class="wrap">
+    <div class="page-h">
+      <h1 class="split">Contact</h1>
+      <div class="row2"><div class="kick mono" data-r>Say hello</div><p class="d" data-r>Questions, collaborations or recruitment. Details below are placeholders.</p><span></span></div>
+    </div>
+    <div class="contact">
+      <div data-r>
+        <div class="rows">
+          <div class="row"><label class="mono">Email</label><div><span>xyz@infinity-sggscc.example</span><button class="copy-b" type="button" data-copy="xyz@infinity-sggscc.example">Copy</button></div></div>
+          <div class="row"><label class="mono">Phone</label><div><span>+91 XXXXX XXXXX</span><button class="copy-b" type="button" data-copy="+91 XXXXX XXXXX">Copy</button></div></div>
+          <div class="row"><label class="mono">Campus</label><div><span>Sri Guru Gobind Singh College of Commerce, Pitampura, Delhi 110034</span></div></div>
+        </div>
+        <div class="socials">
+          <a class="btn" href="https://www.linkedin.com/company/infinitysggscc" target="_blank" rel="noopener">LinkedIn <span class="ar">&nearr;</span></a>
+          <a class="btn" href="https://www.instagram.com/infinity.sggscc" target="_blank" rel="noopener">Instagram <span class="ar">&nearr;</span></a>
+        </div>
+      </div>
+      <form class="form" id="form" data-r novalidate>
+        <div class="two">
+          <div class="field"><label class="mono" for="f-name">Name</label><input id="f-name" type="text" placeholder="Your name" autocomplete="name"></div>
+          <div class="field"><label class="mono" for="f-mail">Email</label><input id="f-mail" type="email" placeholder="you@college.edu" autocomplete="email"></div>
+        </div>
+        <div class="field"><label class="mono" for="f-topic">I want to</label>
+          <select id="f-topic"><option>Join the society</option><option>Collaborate on an event</option><option>Sponsor or partner</option><option>Ask something else</option></select></div>
+        <div class="field"><label class="mono" for="f-msg">Message</label><textarea id="f-msg" placeholder="Tell us what you have in mind"></textarea></div>
+        <div><button class="btn btn-fill" type="submit">Send message <span class="ar">&rarr;</span></button></div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer id="foot">
+  <div class="wrap">
+    <div class="foot-big" aria-hidden="true" id="footBig"></div>
+    <div class="foot-in">
+      <div><div class="id"><img src="assets/logo.png" alt=""><span class="mono">Infinity<br>The Tech Society</span></div><p style="margin-top:16px">Sri Guru Gobind Singh College of Commerce, University of Delhi.</p></div>
+      <div class="foot-links mono"><a href="#home" data-nav>Home</a><a href="#events" data-nav>Events</a><a href="#team" data-nav>Team</a><a href="#contact" data-nav>Contact</a></div>
+      <p class="mono demo">Demo content. Every name, date and number on this site is a sample.</p>
+    </div>
+  </div>
+</footer>
+
+<svg id="prog" viewBox="0 0 120 60" aria-hidden="true"><path class="t" d="M60 30C60 30 45 6 26 6 10 6 4 18 4 30s6 24 22 24c19 0 34-24 34-24s15-24 34-24c16 0 22 12 22 24s-6 24-22 24c-19 0-34-24-34-24z"/><path class="f" id="progPath" pathLength="1" d="M60 30C60 30 45 6 26 6 10 6 4 18 4 30s6 24 22 24c19 0 34-24 34-24s15-24 34-24c16 0 22 12 22 24s-6 24-22 24c-19 0-34-24-34-24z"/></svg>
+
+<div id="ref"><span class="mono">Ref</span><button id="btnIntro" type="button">Replay intro</button><button id="btnIdle" type="button">Idle demo</button></div>
+
+<script src="https://cdn.jsdelivr.net/npm/animejs@4.0.2/dist/bundles/anime.umd.min.js"></script>
+<script>if(!window.anime){document.write('<script src="https://unpkg.com/animejs@4.0.2/dist/bundles/anime.umd.min.js"><\/script>')}</script>
+<script src="main.js"></script>
+</body>
+</html>

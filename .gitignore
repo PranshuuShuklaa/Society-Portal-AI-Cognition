@@ -1,0 +1,45 @@
+# ---- Planning / prompt files: keep private, only the code is public ----
+/design.md
+/agent.md
+/reference.md
+/prompt.md
+/README.md
+/reference/
+/*.zip
+
+# ---- Agent / IDE workspace files ----
+.agent/
+.agents/
+.antigravity/
+.gemini/
+.opencode/
+.claude/
+.cursor/
+.vscode/
+.idea/
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+/fix-pin.md
+
+# ---- Playwright / test output and screenshots ----
+playwright-report/
+test-results/
+.playwright/
+.playwright-cli/
+screenshots/
+*.screenshot.png
+shot*.png
+
+# ---- Secrets and local config ----
+.env
+.env.*
+*.pem
+*.key
+
+# ---- Vercel / dependencies / OS junk ----
+.vercel/
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
